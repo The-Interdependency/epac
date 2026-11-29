@@ -28,11 +28,16 @@ file. The extraction pin above remains historical evidence. Versioned receipts
 under `subatomic/receipts/ucns-828c0b8/` are retained; new-pin receipts occupy a
 separate directory. Changing provenance does not repair or promote a domain claim.
 
-The current repo-local operational skill files match canonical
-`38c64332b840b2bbe1c07e53aeee8996644548e9` (96 files checked). The extraction
+At the earlier qualification, repo-local operational skill files matched
+canonical `38c64332b840b2bbe1c07e53aeee8996644548e9` (96 files checked). The extraction
 doctrine identity above records the earlier origin. Package qualification also
 uses the cross-repository closure's explicit `skill-lib@8de4f12d0f31ff94f41e4a0196c447c0cbe20faf`
 work-graph, test, and ratio discipline without replacing the local snapshot.
+
+The current repo-local source is canonical `skill-lib@b3bcb5f51c19dd9f5e61a38a4d7cb72af178c9cc`;
+strict drift verification covers the established 42-skill subset and its
+referenced doctrine. See `.agents/skills/README.md` and `docs/work-graph.json`.
+The refresh makes no changes to historical package qualification or authority.
 
 ## Continued forge handoff — 2026-09-12
 
