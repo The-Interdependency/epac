@@ -5,7 +5,7 @@ EPAC is an extracted research project originating at `The-Interdependency/stack:
 Before work:
 
 1. read `.agents/skills/README.md` and every applicable `.agents/skills/*/SKILL.md`;
-2. read `docs/PROVENANCE.md`, `docs/work-graph.json`, and the relevant preregistration/result document;
+2. read `docs/PROVENANCE.md`, `docs/work-graph.json`, and the relevant preregistration/result document; the live operational skill pin is in `docs/skill-provenance-current.md` and `.agents/skills/README.md` (the join-term replay binds the historical evidence files byte-for-byte);
 3. preserve epistemic status: implementation success does not transfer physics, chemistry, theorem, proof, measurement, or empirical validity;
 4. preserve falsified results as evidence rather than deleting or rebranding them;
 5. use UCNS only through its own declared public surfaces; do not invent Public Gonol position operations;
