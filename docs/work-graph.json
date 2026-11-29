@@ -20,8 +20,8 @@
     },
     {
       "authority": "organization-wide build and evidence doctrine",
-      "commit": "b3bcb5f51c19dd9f5e61a38a4d7cb72af178c9cc",
-      "relation": "current repo-local skill snapshot source; strict drift verification covers the existing 42-skill subset and referenced doctrine",
+      "commit": "38c64332b840b2bbe1c07e53aeee8996644548e9",
+      "relation": "current repo-local skill snapshot source; all 96 non-manifest files checked byte-for-byte",
       "repository": "The-Interdependency/skill-lib"
     },
     {
@@ -39,5 +39,5 @@
   ],
   "schema": "the-interdependency.stack-manifest",
   "version": "1.0.0",
-  "work_graph_sha256": "08fcab8675f81f70cc145a3b8a3bd5359a460e1ae114b6a29fd85f28a74d66f0"
+  "work_graph_sha256": "7fa5a2dbe357ee26ea744633b3f4d59ff72c4a047a44ba8efe9f4a94b3fdc1ef"
 }
