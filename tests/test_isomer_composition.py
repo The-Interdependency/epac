@@ -1,4 +1,8 @@
-"""Composition and independently supplied connectivity for C2H6O isomers."""
+"""Run with python -m pytest -q tests/test_isomer_composition.py.
+
+Connectivity and idealized coordinates are independently supplied fixtures.
+EPAC supplies the atomic-number ordinal primes used for composition.
+"""
 from collections import Counter
 from math import prod
 
