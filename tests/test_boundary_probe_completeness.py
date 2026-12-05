@@ -70,6 +70,7 @@ from epac_boundary_probe_completeness import (
     AMBIGUOUS,
     BOUNDARY_OBSERVING,
     FALSIFIED,
+    PROVENANCE_IDENTITY,
     SURVIVED,
     UNRESOLVED,
     boundary_probe_completeness_report,
@@ -180,7 +181,11 @@ class BoundaryProbeCompletenessTest(unittest.TestCase):
 
     def test_declared_operations_preserve_unresolved_semantics(self) -> None:
         inventory = self.report["operation_inventory"]
-        self.assertEqual(inventory["operation_count"], 173)
+        self.assertEqual(inventory["operation_count"], 175)
+        for operation in ("epac_atomic.atomic_number_ordinal_prime", "epac_periodic.element_ordinal_prime"):
+            row = self._row_by_operation(self.report, operation)
+            self.assertEqual(row["boundary_relevance"], PROVENANCE_IDENTITY)
+            self.assertIsNone(row["currently_probed"])
         self.assertEqual(inventory["boundary_relevant_count"], 58)
         self.assertEqual(inventory["ambiguous_count"], 76)
         self.assertEqual(inventory["omitted_boundary_relevant_count"], 14)
