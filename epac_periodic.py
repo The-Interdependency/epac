@@ -23,7 +23,7 @@ from __future__ import annotations
 
 from typing import Iterable
 
-from epac_atomic import AtomicRecord, ElectronState, iter_table
+from epac_atomic import AtomicRecord, ElectronState, atomic_number_ordinal_prime, iter_table
 from epac_dimensional_arity import (
     geometry_from_declared_couplings,
     oriented_instance_couplings,
@@ -373,6 +373,19 @@ def replay_element_gonol(receipt: PublicGonolReceipt) -> PublicGonolReceipt:
     return replay_public_gonol(receipt)
 
 
+def element_ordinal_prime(gonol: ClosedPublicGonol) -> int:
+    """Read the ordinal prime from the Z carried by a closed element occurrence."""
+    if gonol.relation not in {"epac.atomic.element", "epac.subatomic.element"}:
+        raise ValueError("ordinal prime requires an element gonol")
+    values = [value for key, value in gonol.carried_options if key == "Z"]
+    if len(values) != 1:
+        raise ValueError("element must carry exactly one atomic number Z")
+    value = values[0]
+    if not value.isascii() or not value.isdecimal() or value.startswith("0"):
+        raise ValueError("carried Z must be a canonical positive decimal integer")
+    return atomic_number_ordinal_prime(int(value))
+
+
 def atomic_of(symbol: str) -> AtomicRecord:
     for record in iter_table():
         if record.symbol == symbol:
@@ -400,6 +413,7 @@ __all__ = [
     "construct_element_gonol",
     "construct_periodic_table",
     "replay_element_gonol",
+    "element_ordinal_prime",
     "atomic_of",
     "symbol_of",
     "carried",

@@ -35,6 +35,25 @@ The extraction preserves the stack research artifacts and their epistemic status
 - `docs/` — scope, arity, preregistration, provenance, work graph, and graduation records.
 - `.agents/skills/` — repo-local copy of canonical organization skills, sourced from `The-Interdependency/skill-lib`.
 
+## Atomic-number ordinal prime
+
+EPAC assigns each element the prime at its atomic number's one-based position.
+Hydrogen is 2, carbon is 13, and oxygen is 19. The numeric lookup covers
+Z = 1–118. Detailed atomic records cover H–Kr, and the frozen public table
+contains H–Ar. The prime is an identity label derived from the Z already
+carried in periodic and subatomic element receipts.
+
+```python
+from epac_atomic import atomic_number_ordinal_prime, atomic_record
+from epac_molecular import construct_molecule
+from epac_periodic import element_ordinal_prime
+
+assert atomic_number_ordinal_prime(118) == 647
+assert atomic_record(8).ordinal_prime == 19
+atoms = construct_molecule("H2O").receipt.gonol.participants
+assert [element_ordinal_prime(atom) for atom in atoms] == [2, 2, 19]
+```
+
 ## Verification
 
 The package gate executes:
