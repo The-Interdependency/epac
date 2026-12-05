@@ -35,11 +35,14 @@ construction, evidence, provenance and visualization modules. The inventory cove
 
 | item | count |
 |---|---:|
-| declared operations classified | 173 |
+| declared operations classified | 175 |
 | boundary-relevant operations | 58 |
 | omitted boundary-relevant operations | 14 |
 | omitted operations that distinguish same-B frozen states | 3 |
 | ambiguous operations | 76 |
+
+The two ordinal-prime lookups read element identity from atomic number. The
+ledger classifies both as provenance/identity only.
 
 Seventy-six public callable addresses, including the representation, probe-relativity, minimal-refinement, probe-completeness, join-term, and held-out validation surfaces, have unresolved boundary relevance. Each of the nine held-out operations has an explicit unresolved mapping reason: selection rules, prediction envelopes, oracle data, and comparison receipts have not been measured against the frozen 27-state construction or same-B discrimination. Integrity verification does not establish that mapping. Unknown names are not classified by substrings or treated as internal/non-boundary. The ledger records these uncertainties explicitly. Existing counterexamples still falsify completeness; unresolved operations do not erase that evidence.
 

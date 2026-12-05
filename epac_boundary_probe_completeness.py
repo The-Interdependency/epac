@@ -370,6 +370,11 @@ _HELDOUT_OPERATION_RELEVANCE = {
 
 
 def _classify_operation(module: str, name: str) -> str:
+    if (module, name) in {
+        ("epac_atomic", "atomic_number_ordinal_prime"),
+        ("epac_periodic", "element_ordinal_prime"),
+    }:
+        return PROVENANCE_IDENTITY
     if module == "epac_heldout_validation":
         return _HELDOUT_OPERATION_RELEVANCE.get(name, (AMBIGUOUS, "hmmm: unclassified held-out operation"))[0]
     if module == "epac_join_term":
