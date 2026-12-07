@@ -5,6 +5,7 @@ recursive-include tools *.py *.sh
 include requirements-build.txt
 recursive-include tests *.py
 recursive-include docs *.md *.json
+recursive-include docs/research/verified-refinement-20260915 *.py *.sh SHA256SUMS
 recursive-include data *.json
 recursive-include subatomic *.md *.json
 recursive-include .agents/skills *
